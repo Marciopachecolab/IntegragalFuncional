@@ -1,0 +1,8 @@
+id,usuario,senha_hash,nivel_acesso,status,data_criacao,ultimo_acesso,tentativas_falhas,bloqueado_ate,preferencias
+b5af33d7,admin_master,$2b$12$lUjNVNL1z9dI1Mur9N96mOoMcCpCO93O1riExwrG/wdl1ulwv76tu,ADMIN,ATIVO,2025-11-30,2025-11-30 23:40:57,0,,"{""tema"": ""claro"", ""idioma"": ""pt_BR"", ""notificacoes"": ""True""}"
+c2c9782d,lab_supervisor,$2b$12$VvvlID4HQSwg04/iQ6YxvOztpV78pGEhHQeVi5eund4a2CeuzfjsG,MASTER,ATIVO,2025-11-30,2025-11-30 23:40:57,0,,"{""tema"": ""claro"", ""idioma"": ""pt_BR"", ""notificacoes"": ""True""}"
+091edb15,tecnico_lab,$2b$12$w4gXmyvJhv2mmzFrGSlm7u.hzIeZ0AA256GnawUFgtU2EzT8zXJWK,DIAGNOSTICO,ATIVO,2025-11-30,2025-11-30 23:40:58,0,,"{""tema"": ""claro"", ""idioma"": ""pt_BR"", ""notificacoes"": ""True""}"
+ffaba358,marcio,$2b$12$aLHpMO0lH1Zp.p.VAgIi4uQ3agFXLrn2CThvHbmQ6EgNyPCAcxQeq,ADMIN,ATIVO,2025-11-30,2025-11-30 23:40:58,0,,"{""tema"": ""claro"", ""idioma"": ""pt_BR"", ""notificacoes"": ""True""}"
+9de4ae47,user1,123,DIAGNOSTICO,ATIVO,2026-02-22,,0,,{}
+b2d2fbb3,user2,456,DIAGNOSTICO,ATIVO,2026-02-22,,0,,{}
+99978b79,marcio2,$2b$12$CvfYpdUlJyLcZ7nvfrTAj.WCxmNfwLptTpKceORXQDJQeX4vfhR4e,MASTER,ATIVO,2026-03-10,,0,,{}

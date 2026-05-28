@@ -1,0 +1,110 @@
+{
+  "nome_exame": "rtrtrtrtrtrt",
+  "slug": "3212",
+  "equipamento": "7500",
+  "tipo_placa_analitica": "96",
+  "esquema_agrupamento": "96->48",
+  "kit_codigo": "",
+  "alvos": [
+    "alvo1",
+    "alvo2",
+    "RP",
+    "ALVO3"
+  ],
+  "mapa_alvos": {
+    "alvo1": "alvo1",
+    "alvo2": "alvo2",
+    "RP": "RP",
+    "ALVO3": "ALVO3"
+  },
+  "faixas_ct": {
+    "detect_max": 38.0,
+    "inconc_min": 35.01,
+    "inconc_max": 40.0,
+    "rp_min": 10.0,
+    "rp_max": 38.0
+  },
+  "rps": [
+    "RP"
+  ],
+  "export_fields": [],
+  "panel_tests_id": "3212",
+  "controles": {
+    "cn": [],
+    "cp": [
+      "RP"
+    ]
+  },
+  "comentarios": "Cadastro via wizard V2 compat mode",
+  "versao_protocolo": "1.0",
+  "pocos_por_amostra": 2,
+  "targets_por_poco": [
+    {
+      "alvo": "alvo1",
+      "filtro": "FAM",
+      "poco": 1,
+      "tipo": "VIRAL"
+    },
+    {
+      "alvo": "alvo2",
+      "filtro": "VIC",
+      "poco": 1,
+      "tipo": "VIRAL"
+    },
+    {
+      "alvo": "RP",
+      "filtro": "ROX",
+      "poco": 1,
+      "tipo": "VIRAL"
+    },
+    {
+      "alvo": "ALVO3",
+      "filtro": "CY5",
+      "poco": 2,
+      "tipo": "VIRAL"
+    },
+    {
+      "alvo": "RP",
+      "filtro": "ROX",
+      "poco": 2,
+      "tipo": "RP"
+    }
+  ],
+  "limiares_ct_por_alvo_poco": [
+    {
+      "alvo": "alvo1",
+      "poco": 1,
+      "ct_minimo": 10.0,
+      "ct_detectavel_limite": 35.0,
+      "ct_inconclusivo_limite": 40.0
+    },
+    {
+      "alvo": "alvo2",
+      "poco": 1,
+      "ct_minimo": 10.0,
+      "ct_detectavel_limite": 35.0,
+      "ct_inconclusivo_limite": 40.0
+    },
+    {
+      "alvo": "RP",
+      "poco": 1,
+      "ct_minimo": 10.0,
+      "ct_detectavel_limite": 35.0,
+      "ct_inconclusivo_limite": 40.0
+    },
+    {
+      "alvo": "ALVO3",
+      "poco": 2,
+      "ct_minimo": 10.0,
+      "ct_detectavel_limite": 38.0,
+      "ct_inconclusivo_limite": 40.0
+    },
+    {
+      "alvo": "RP",
+      "poco": 2,
+      "ct_minimo": 10.0,
+      "ct_detectavel_limite": 35.0,
+      "ct_inconclusivo_limite": 40.0
+    }
+  ]
+}

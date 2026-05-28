@@ -1,0 +1,191 @@
+[
+  {
+    "protocol_id": "vr1e2_biomanguinhos",
+    "rules": [
+      {
+        "target": "DEFAULT_VIRAL",
+        "applies_to_types": [
+          "VIRAL"
+        ],
+        "conditions": [
+          {
+            "range": [
+              0,
+              38.0
+            ],
+            "result": "DETECTADO",
+            "color": "#FFCCCB"
+          },
+          {
+            "range": [
+              38.01,
+              40.0
+            ],
+            "result": "INCONCLUSIVO",
+            "color": "#ADD8E6"
+          }
+        ],
+        "default_result": "NAO DETECTADO"
+      },
+      {
+        "target": "RP",
+        "conditions": [
+          {
+            "range": [
+              15,
+              35
+            ],
+            "result": "VALIDO",
+            "is_valid_control": true
+          }
+        ],
+        "default_result": "INVALIDO"
+      }
+    ]
+  },
+  {
+    "protocol_id": "zdcbm",
+    "rules": [
+      {
+        "target": "ZK",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              38.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              38.1,
+              40.0
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "CHIK",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              40.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              40.1,
+              40.1
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "RP",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              34.9999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              35.0,
+              35.0
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "DEN1",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              40.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              40.1,
+              40.1
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "DEN2",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              40.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              40.1,
+              40.1
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "DEN3",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              40.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              40.1,
+              40.1
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      },
+      {
+        "target": "DEN4",
+        "default_result": "Nao Detectavel",
+        "conditions": [
+          {
+            "range": [
+              8.1,
+              40.0999
+            ],
+            "result": "Detectavel"
+          },
+          {
+            "range": [
+              40.1,
+              40.1
+            ],
+            "result": "Indeterminado"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+    {
+        "id": "abi_7500",
+        "name": "ABI 7500 Real-Time PCR",
+        "file_signatures": [
+            {
+                "check": "filename_extension",
+                "value": [
+                    ".xlsx",
+                    ".xls",
+                    ".csv"
+                ]
+            },
+            {
+                "check": "contains_header",
+                "value": "Block Type"
+            },
+            {
+                "check": "contains_column",
+                "value": "Target Name"
+            }
+        ],
+        "data_cleaning": {
+            "start_row_strategy": "search_header",
+            "header_keywords": [
+                "Well",
+                "Sample Name",
+                "Target Name"
+            ],
+            "decimal_separator": ".",
+            "null_values": [
+                "Undetermined",
+                "N/A",
+                "",
+                "NaN",
+                "nan",
+                " ",
+                "-",
+                "N/D"
+            ],
+            "encoding": "utf-8"
+        },
+        "column_mapping": {
+            "well": [
+                "Well",
+                "Pos",
+                "Poço",
+                "Poco"
+            ],
+            "sample_id": [
+                "Sample Name",
+                "Sample ID",
+                "Nome Amostra"
+            ],
+            "target_name": [
+                "Target Name",
+                "Target",
+                "Nome Alvo"
+            ],
+            "filter_dye": [
+                "Reporter",
+                "Dye",
+                "Filtro"
+            ],
+            "ct_value": [
+                "Ct",
+                "C(t)",
+                "Cт",
+                "CT"
+            ]
+        }
+    }
+]

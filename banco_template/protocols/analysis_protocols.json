@@ -1,0 +1,121 @@
+[
+  {
+    "id": "vr1e2_biomanguinhos",
+    "display_name": "VR1e2 - Biomanguinhos",
+    "version": "1.0",
+    "targets_configuration": {
+      "SC2": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "HMPV": {
+        "filter": "VIC",
+        "type": "VIRAL"
+      },
+      "INF A": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "INF B": {
+        "filter": "VIC",
+        "type": "VIRAL"
+      },
+      "ADV": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "RSV": {
+        "filter": "VIC",
+        "type": "VIRAL"
+      },
+      "HRV": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "RP": {
+        "filter": "CY5",
+        "type": "CONTROL_INTERNAL"
+      }
+    },
+    "validation_rules": {
+      "run_validation": [
+        {
+          "rule": "CONTROL_EXISTS",
+          "target": "CN",
+          "severity": "FATAL",
+          "error_msg": "Controle Negativo NAO encontrado na placa!"
+        },
+        {
+          "rule": "CONTROL_EXISTS",
+          "target": "CP",
+          "severity": "WARNING",
+          "error_msg": "Controle Positivo ausente (verificar split-run)."
+        }
+      ],
+      "sample_validation": [
+        {
+          "rule": "REQUIRE_INTERNAL_CONTROL",
+          "if_target_missing": [
+            "SC2",
+            "HMPV",
+            "INF A",
+            "INF B",
+            "ADV",
+            "RSV",
+            "HRV"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "zdcbm",
+    "display_name": "ZDC BioManguinhos",
+    "targets_configuration": {
+      "ZK": {
+        "filter": "VIC",
+        "type": "VIRAL"
+      },
+      "CHIK": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "RP": {
+        "filter": "NED",
+        "type": "RP"
+      },
+      "DEN1": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "DEN2": {
+        "filter": "ROX",
+        "type": "VIRAL"
+      },
+      "DEN3": {
+        "filter": "FAM",
+        "type": "VIRAL"
+      },
+      "DEN4": {
+        "filter": "ROX",
+        "type": "VIRAL"
+      }
+    },
+    "validation_rules": {
+      "run_validation": [
+        {
+          "rule": "CONTROL_EXISTS",
+          "target": "CN",
+          "severity": "FATAL",
+          "error_msg": "Controle Negativo NAO encontrado na placa!"
+        },
+        {
+          "rule": "CONTROL_EXISTS",
+          "target": "CP",
+          "severity": "WARNING",
+          "error_msg": "Controle Positivo ausente."
+        }
+      ]
+    }
+  }
+]
